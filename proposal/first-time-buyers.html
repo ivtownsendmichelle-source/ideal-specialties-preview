@@ -42,24 +42,25 @@
   <section class="block">
     <div class="wrap">
       <p class="eyebrow">First-time buyers</p>
-      <h1 class="contact-heading">Welcome. Here is how your first order works.</h1>
-      <p class="lead">Buying food is new for a lot of food banks right now. We have helped more than 150 of them, and we will walk you through every step.</p>
+      <h1 class="contact-heading">Haven't bought from I&nbsp;Deal&nbsp;Specialties before?</h1>
+      <p class="lead">Tell us a little about your food bank and an I&nbsp;Deal&nbsp;Specialties team member will contact you.</p>
+      <div class="ready-row">
+        <form class="contact-card lead-form" id="lf">
+          <p class="name">Have a team member contact you</p>
+          <label for="n">Your name</label><input id="n" required autocomplete="name">
+          <label for="e">Email</label><input id="e" type="email" required autocomplete="email">
+          <label for="o">Food bank</label><input id="o" required>
+          <label for="st">State</label><select id="st" required><option value="">Choose your state</option></select>
+          <p class="page-action"><button class="btn btn-primary btn-navy" type="submit">Contact me</button></p>
+          <p class="done" id="ok" hidden></p>
+        </form>
+        <figure class="partner-mark"><img src="../assets/partnership.webp" alt="The I Deal Partnership"><figcaption>Committed to supporting your mission of feeding those in need</figcaption></figure>
+      </div>
       <ol class="step-grid">
-        <li><span class="step-num">1</span><span class="step-title">Intro call</span><span class="step-text">Tell us about your programs, your warehouse, and what you are short on this year.</span></li>
+        <li><span class="step-num">1</span><span class="step-title">We reach out</span><span class="step-text">A member of our team contacts you to learn about your programs and what you are short on this year.</span></li>
         <li><span class="step-num">2</span><span class="step-title">We source</span><span class="step-text">We find quality product that meets your needs.</span></li>
         <li><span class="step-num">3</span><span class="step-title">Delivered pricing</span><span class="step-text">Our network uses a wide variety of carriers to get your order to your dock, wherever you are.</span></li>
       </ol>
-      <div class="ready-row">
-      <div class="contact-card ready-card">
-        <p class="name">Helpful to have ready for the call</p>
-        <p class="row hand-bullet">Your delivery address and receiving hours</p>
-        <p class="row hand-bullet">Dock and storage details (dry, cooler, freezer)</p>
-        <p class="row hand-bullet">The programs you are buying for</p>
-        <p class="row hand-bullet">Who approves purchases on your team</p>
-      </div>
-      <figure class="partner-mark"><img src="../assets/partnership.webp" alt="The I Deal Partnership"><figcaption>Committed to supporting your mission of feeding those in need</figcaption></figure>
-      </div>
-      <p class="page-action"><a class="btn btn-primary btn-navy" href="book.html">Book your intro call</a></p>
     </div>
   </section>
   </main>

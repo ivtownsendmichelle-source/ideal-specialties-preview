@@ -53,3 +53,7 @@
 .btn-primary.btn-navy:hover,.btn-primary.btn-navy:focus,.btn-primary.btn-navy:active{background:var(--navy-deep);border-color:var(--navy-deep);color:#fff;box-shadow:6px 6px 0 var(--red)}
 .hand-bullet{position:relative;padding-left:36px}
 .hand-bullet::before{content:"";position:absolute;left:0;top:50%;width:24px;height:24px;transform:translateY(-50%);background:url(heart-hands.png) center/contain no-repeat}
+.lead-form label{display:block;font-weight:700;font-size:14.5px;margin:14px 0 6px}
+.lead-form input,.lead-form select,.lead-form textarea{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:2px solid var(--line);background:#fff;border-radius:0;color:var(--ink)}
+.lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{outline:none;border-color:var(--navy)}
+.ready-row{margin-top:30px}

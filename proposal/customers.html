@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Book a Call · I Deal Specialties</title>
+  <title>Current Customers · I Deal Specialties</title>
   <meta name="description" content="Contact Lorie Gelb at I Deal Specialties for delivered pricing and availability on food-bank staples. Call 216-789-9009 or email lorie@idealspecialties.net.">
   <link rel="canonical" href="https://www.idealspecialties.net/contact.html">
   <link rel="icon" type="image/png" href="../assets/favicon.png">
@@ -41,26 +41,20 @@
   <main>
   <section class="block">
     <div class="wrap">
-      <p class="eyebrow">Book your intro call</p>
-      <h1 class="contact-heading">Where is your food bank?</h1>
-      <p class="lead">We will match you with the I Deal Specialties contact for your region, in your time zone.</p>
-      <div class="state-pick"><label for="st">State</label><select id="st"><option value="">Choose your state</option></select></div>
-      <div class="book-grid" id="bkwrap" hidden>
-        <div class="contact-card rep-card" id="who"></div>
-        <form class="contact-card book-form" id="bk">
-          <p class="name">Pick a time</p>
-          <p class="tz" id="tz"></p>
-          <div class="chips" id="days"></div>
-          <div class="chips" id="slots"></div>
-          <label for="n">Your name</label><input id="n" required>
+      <p class="eyebrow">Current customers</p>
+      <h1 class="contact-heading">What else can we help source for you?</h1>
+      <p class="lead">You can see what we carry today on our homepage. If there is something else your food bank needs, tell us and we will go find it.</p>
+      <div class="ready-row">
+        <form class="contact-card lead-form" id="cf">
+          <p class="name">Tell us what you need</p>
+          <label for="n">Your name</label><input id="n" required autocomplete="name">
+          <label for="e">Email</label><input id="e" type="email" required autocomplete="email">
           <label for="o">Food bank</label><input id="o" required>
-          <label for="ph">Best phone number</label><input id="ph" type="tel" required>
-          <label for="w">What are you hoping to buy?</label><input id="w" placeholder="For example: proteins for our backpack program">
-          <label for="t">Have you bought food from a broker before?</label>
-          <select id="t"><option>No, this is new for us</option><option>Yes, with other suppliers</option><option>Yes, with I Deal Specialties before</option></select>
-          <p class="page-action"><button class="btn btn-primary btn-navy" type="submit">Confirm call</button></p>
+          <label for="w">What else would you like us to source?</label><textarea id="w" rows="4" required placeholder="For example: shelf-stable milk for our summer program"></textarea>
+          <p class="page-action"><button class="btn btn-primary btn-navy" type="submit">Send</button></p>
           <p class="done" id="ok" hidden></p>
         </form>
+        <figure class="partner-mark"><img src="../assets/partnership.webp" alt="The I Deal Partnership"><figcaption>Committed to supporting your mission of feeding those in need</figcaption></figure>
       </div>
     </div>
   </section>
